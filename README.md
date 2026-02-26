@@ -35,4 +35,3 @@ WordPress 5.0+
 Author
 Quinton Dreyer
 Full-Stack Developer | Custom Systems & Architecture
-GitHub | LinkedIn
